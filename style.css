@@ -6,3 +6,5 @@
 .home-actions{display:flex;gap:6px;align-items:center}.home-actions button{padding:10px 8px;white-space:nowrap;font-size:14px}.news-button{position:relative}.news-dot{display:inline-block;width:9px;height:9px;background:#ff7777;border-radius:50%;margin-left:5px;vertical-align:middle}.news-new{color:#ff9b9b;font-size:12px}.news-entry h2{margin-top:8px}.news-entry p{white-space:pre-wrap;overflow-wrap:anywhere}
 
 .news-entry p{white-space:pre-wrap;overflow-wrap:anywhere;}
+
+.sound-group{border-top:1px solid #71869c;padding:10px 0}.sound-group input[type=range]{display:block;width:100%}.sound-group output{float:right}.sound-group button{min-height:44px}#soundMute{width:100%}

@@ -8,3 +8,13 @@
 .news-entry p{white-space:pre-wrap;overflow-wrap:anywhere;}
 
 .sound-group{border-top:1px solid #71869c;padding:10px 0}.sound-group input[type=range]{display:block;width:100%}.sound-group output{float:right}.sound-group button{min-height:44px}#soundMute{width:100%}
+
+/* v0.18: room backgrounds; keep the original sprite layout */
+.scene.room3{background:#192331 url("assets/rooms/suite.webp") center center / cover no-repeat;}
+.scene.room4{background:#192331 url("assets/rooms/wizard.webp") center center / cover no-repeat;}
+.scene.room5{background:#192331 url("assets/rooms/space.webp") center center / cover no-repeat;}
+.scene.room6{background:#192331 url("assets/rooms/ryokan.webp") center center / cover no-repeat;}
+.scene.room7{background:#192331 url("assets/rooms/candy.webp") center center / cover no-repeat;}
+
+/* Welcome guide */
+.welcome-dialog{box-sizing:border-box;width:min(100%,680px);max-width:100%;max-height:100dvh;margin:auto;padding:0;border:0;background:#102332;color:#fff;overflow:auto;border-radius:12px;overscroll-behavior:contain}.welcome-dialog::backdrop{background:#08121eeb}.welcome-inner{padding:0 0 max(12px,env(safe-area-inset-bottom));}.welcome-inner img{display:block;width:100%;height:auto}.welcome-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;flex-wrap:wrap}.welcome-controls label{display:flex;align-items:center;gap:6px;font-size:14px;margin:0}.welcome-controls input{width:22px;height:22px;accent-color:#e1c477}.welcome-controls button{background:#e1c477;color:#192331;font-weight:bold;flex:1;min-width:150px;padding:14px 8px}.welcome-dialog p{margin:0;padding:0 12px;font-size:12px}.home-actions{flex-wrap:wrap;justify-content:flex-end}.home-actions button{padding:8px 6px;font-size:12px}
